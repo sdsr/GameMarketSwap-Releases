@@ -1,0 +1,40 @@
+Game Market Swap / Genshin Market Swapper
+Copyright 2026 Game Market Swap contributors
+
+The project's original application, helper, common protocol, scripts, tests,
+and documentation are licensed under the Apache License, Version 2.0, except
+where a file or bundled component identifies different terms. See LICENSE.
+
+This distribution includes third-party software under its original licenses:
+
+- LibADB Android 3.1.1, using its Apache-2.0 option, together with the original
+  BSD-3-Clause and MIT portions. Local changes and retained upstream notices
+  are documented in third_party/README.md and third_party/libadb.
+- SPAKE2 Android 2.2.1 and its pinned native source, under LGPL-3.0. Native
+  components also retain their ISC, MIT, and Apache-2.0 notices. Its use in this
+  application is covered by LGPL-3.0. The LGPL-3.0 and GPL-3.0 license texts,
+  corresponding source, application code, and rebuild instructions accompany
+  this distribution. Modifying the library and reverse engineering to debug
+  such modifications are not restricted by this project's distribution terms.
+- Conscrypt Android 2.5.3, under Apache-2.0 with its upstream NOTICE and bundled
+  Harmony and Netty notices.
+- Bouncy Castle provider 1.81, under the Bouncy Castle license.
+- AndroidX annotations 1.3.0, under Apache-2.0.
+
+The source paths mentioned in this NOTICE are inside the downloadable beta ZIP.
+License texts and notices are in its app/src/main/assets/licenses and the APK's
+assets/licenses directory. The dependency versions, source archive locations,
+checksums, and rebuild instructions are in third_party/README.md and
+third_party/dependencies.sha256. See docs/LICENSING.md for the distribution scope.
+
+Game names, store names, game and store icons, trademarks, and screenshots
+containing those assets retain their respective owners' rights. This project's
+Apache-2.0 grant does not relicense them or grant trademark permissions.
+This project is not presented as endorsed by the game publishers or stores.
+
+The beta package retains the device-validated 0.5.0 APK unchanged. This NOTICE
+and LICENSE are supplied alongside it; the APK's existing upstream notices
+remain intact. Recipients must receive the matching source and license material
+with the APK, including when they cannot access the project's repository.
+
+This NOTICE is informational and does not alter any license terms.
