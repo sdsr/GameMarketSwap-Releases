@@ -1,10 +1,21 @@
-# 여기부터 시작하세요 · 0.6.0 베타
+# 여기부터 시작하세요 · 0.6.1 베타
 
-[0.6.0 그림 설명서 PDF](https://github.com/sdsr/GameMarketSwap-Releases/releases/download/v0.6.0-beta/GameMarketSwap-User-Guide-0.6.0-ko.pdf) · [0.5.0 이전 설치 안내](https://github.com/sdsr/GameMarketSwap-Releases/blob/v0.5.0-beta/INSTALL.md)
+[0.6.1 절차 설명서 PDF](https://github.com/sdsr/GameMarketSwap-Releases/releases/download/v0.6.1-beta/GameMarketSwap-User-Guide-0.6.1-ko.pdf) · [0.5.0 이전 설치 안내](https://github.com/sdsr/GameMarketSwap-Releases/blob/v0.5.0-beta/INSTALL.md)
 
-[**0.6.0 베타 ZIP 다운로드**](https://github.com/sdsr/GameMarketSwap-Releases/releases/download/v0.6.0-beta/GameMarketSwap-0.6.0-beta.zip)를 받아 압축을 모두 풀고 **START_HERE.html**을 여세요. 폰에 설치할 파일은 **`dist/GameMarketSwap-0.6.0.apk`**입니다. APK와 대응 소스, 라이선스, 안내서를 함께 제공합니다. 현재 PDF 설명서는 ZIP의 `output/pdf/GameMarketSwap-User-Guide-0.6.0-ko.pdf`입니다.
+[**0.6.1 베타 ZIP 다운로드**](https://github.com/sdsr/GameMarketSwap-Releases/releases/download/v0.6.1-beta/GameMarketSwap-0.6.1-beta.zip)를 받아 압축을 모두 풀고 **START_HERE.html**을 여세요. 폰에 설치할 파일은 **`dist/GameMarketSwap-0.6.1.apk`**입니다. APK와 대응 소스, 라이선스, 안내서를 함께 제공합니다. 현재 PDF 설명서는 ZIP의 `output/pdf/GameMarketSwap-User-Guide-0.6.1-ko.pdf`입니다.
 
-게임 마켓 전환은 게임의 두 공식 스토어 버전에서 사용자가 고른 원본 데이터를 번갈아 사용하도록 도와줍니다. 0.6.0의 새 설정은 **선택 원본 방식**입니다. 다른 스토어의 데이터 내용이 달라도 먼저 보관한 뒤 사용할 수 있습니다.
+게임 마켓 전환은 게임의 두 공식 스토어 버전에서 사용자가 고른 원본 데이터를 번갈아 사용하도록 도와줍니다. 0.6.1의 새 설정은 **선택 원본 방식**입니다. 다른 스토어의 데이터 내용이 달라도 먼저 보관한 뒤 사용할 수 있습니다.
+
+## 이미 0.6.0을 사용 중이라면
+
+1. 진행 중인 작업이 끝난 뒤 기존 앱을 삭제하지 않고 **GameMarketSwap-0.6.1.apk**로 업데이트합니다.
+2. Wi-Fi와 무선 디버깅을 켜고 **도우미 시작**을 누릅니다. 저장된 페어링을 사용합니다. PC가 있다면 동봉 USB 시작 도구도 사용할 수 있습니다.
+3. **실행 중**을 확인한 뒤 **도우미 상태 새로고침** 또는 **상태 다시 확인**으로 현재 게임 상태를 읽습니다.
+4. 기존 선택 원본 관리 상태에서 현재 버전 **실행** 또는 다른 스토어 **전환·실행**을 누릅니다.
+
+선택 원본을 다시 설정하거나 관리 종료할 필요는 없습니다. 정상적인 플레이·다운로드로 원본이 바뀐 경우에도 수동 전체 재검사를 선행하지 않고 현재 상태를 확인해 전환합니다. 두 공식 게임 앱의 버전과 폴더·권한·대기 작업 검사는 계속 적용합니다. 실제 오류가 있으면 그 사유를 해결해야 합니다.
+
+0.6.1 PDF는 현재 절차를 설명하고 공통 흐름에는 0.6.0 설명용 앱 화면을 재사용합니다. 이미 관리 중인 게임은 아래의 처음 설정 단계를 반복하지 않습니다.
 
 ## 준비와 업데이트
 
@@ -55,13 +66,13 @@
 | 각 스토어의 원래 폴더로 돌려놓고 관리 종료 | 전환 관리 종료·원래 경로 복구 |
 | 게임 관리 상태를 유지하며 도우미만 끄기 | 페어링·연결 설정 → 도우미 종료 |
 
-선택 원본 방식의 **업데이트 후 호환성 재검사**는 설치 버전과 현재 원본을 확인합니다. 다른 보관본과 내용이 같다는 승인은 아닙니다. 실제 게임 실행·로그인·결제 호환성은 해당 공식 앱에서 확인합니다.
+0.6.1의 선택 원본 전환은 게임을 종료한 뒤 현재 설치 버전·원본 경로·소유권과 설정을 확인합니다. 정상적인 플레이 변화마다 **업데이트 후 호환성 재검사**를 먼저 실행할 필요는 없습니다. 이 별도 재검사 기능은 원본을 자세히 확인할 때 사용할 수 있으며, 다른 보관본과 내용이 같다는 승인은 아닙니다. 기존 일치 방식과 리소스 삭제의 검사 조건은 유지합니다. 실제 게임 실행·로그인·결제 호환성은 해당 공식 앱에서 확인합니다.
 
 ## 도우미의 자원 사용과 검증 범위
 
 도우미는 메모리를 사용합니다. 대기 중에는 요청을 기다리고 30초마다 전환 앱의 설치·서명을 확인하며 CPU를 계속 깨어 있게 하는 잠금은 사용하지 않습니다. 메모리 용량·배터리 소모율은 아직 측정하지 않았습니다. 전체 비교·정리 중에는 CPU와 저장장치 사용량이 늘어납니다.
 
-0.6.0은 S26 Ultra / Android 17에서 격리 앱 검사와 실제 원신 정리를 확인했습니다. Galaxy Store 원본 1,745개 전체 해시와 양쪽 설정 항목을 보존하면서 Google Play 보관본 리소스를 정리했고 **50.99 GiB**를 확보했습니다. 이번 0.6 작업에서 실제 플레이·음성·결제를 새로 검증하지는 않았습니다. [검증 기록](VERIFICATION.md)
+0.6.1은 S26 Ultra / Android 17에서 실제 원신의 Google Play → Galaxy Store 복귀를 확인했습니다. 리소스 1,745개 파일의 식별자·크기·수정 시각, 최신 설정과 기존 50.99 GiB 절약량을 유지했습니다. 새 리소스 삭제와 전체 내용 재해시, 게임 내 플레이·음성·결제 시험은 이번 복귀에 포함하지 않았습니다. [검증 기록](VERIFICATION.md)
 
 ZIP의 현재 버전 상세 설명서 · [개인정보 안내](PRIVACY.md) · [라이선스 고지](NOTICE) · [문제 제보](https://github.com/sdsr/GameMarketSwap-Releases/issues)
 
